@@ -216,12 +216,16 @@ nav a.cta:hover{background:var(--cyan);border-color:var(--cyan);color:var(--dark
 .content .eyebrow{color:var(--accent);margin-bottom:22px;}
 .content h1 + .lede{font-size:clamp(20px,2vw,27px);font-weight:300;color:var(--ink);line-height:1.4;letter-spacing:-0.01em;max-width:720px;margin-bottom:48px;}
 .course-hero--banner{padding:0;min-height:clamp(380px,52vw,640px);}
-.about{padding-top:clamp(72px,8vw,110px);}
+/* "Meet Jane & Alan": same two-column layout as the home page workshop blocks */
+.content.about{
+  max-width:var(--maxw);padding:84px 32px;
+  display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;
+}
 .about h2{font-weight:500;font-size:clamp(30px,3.6vw,46px);line-height:1.05;letter-spacing:-0.025em;color:var(--ink);max-width:820px;margin-bottom:26px;}
 .about h2 + .lede{margin-bottom:40px;}
-.about-media{float:right;width:min(48%,480px);margin:4px 0 22px 44px;shape-outside:margin-box;}
-.about-media img{width:100%;border-radius:16px;display:block;box-shadow:0 24px 60px -24px rgba(0,0,0,.45);}
-@media(max-width:720px){.about-media{float:none;width:100%;margin:0 0 30px;}}
+.about-media{min-width:0;}
+.about-media img{display:block;width:100%;height:auto;aspect-ratio:1200/758;object-fit:contain;border-radius:22px;}
+@media(max-width:960px){.content.about{grid-template-columns:1fr;gap:40px;padding:64px 32px;}}
 .course-hero--banner::after{background:linear-gradient(180deg,rgba(11,19,15,.18) 0%,rgba(11,19,15,0) 30%);}
 .content .lead{font-size:clamp(22px,2.2vw,30px);font-weight:400;line-height:1.32;letter-spacing:-0.015em;color:var(--ink);margin-bottom:36px;}
 .content p{font-size:19px;font-weight:300;color:var(--muted);line-height:1.66;margin-bottom:26px;}
